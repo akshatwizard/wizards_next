@@ -54,7 +54,7 @@ export const POSTS: BlogPost[] = [
         slug: 'google-search-ranking-hub-ranking-feedback',
         title: 'Google Search Ranking Hub: How to Track Core Updates and Send Ranking Feedback',
         metaTitle: 'Google Search Ranking Hub: Updates & Feedback',
-        description: 'Google launched a Search ranking hub on 24 Nov 2026 with ranking principles, update notices and a Search Console feedback route. What it means before the December core update.',
+        description: 'Google’s new Search ranking hub (24 Nov 2026): ranking principles, update notices and Search Console feedback, plus what to do before the December core update.',
         keyword: 'Google Search ranking hub',
         category: 'SEO',
         tags: ['SEO', 'Google Search', 'Core Update', 'Search Console', 'Search Status Dashboard'],
