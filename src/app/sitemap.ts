@@ -13,7 +13,9 @@ const sectorPaths = (NavMenu.find((m) => m.name === "Sectors")?.subMenu ?? []).m
 );
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const now = new Date();
+    // Fixed date, not build time: Google ignores lastmod that changes on every
+    // deploy. Bump this when the static pages actually change.
+    const now = new Date("2026-11-30T00:00:00+05:30");
 
     const staticRoutes: MetadataRoute.Sitemap = [
         { url: `${SITE_URL}/`, lastModified: now, changeFrequency: "weekly", priority: 1 },
