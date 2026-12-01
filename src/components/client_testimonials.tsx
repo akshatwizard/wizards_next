@@ -51,7 +51,7 @@ export default function Testimonials() {
                         <p className="text-zinc-200 text-sm font-light max-w-md leading-relaxed">
                             {hasQuotes
                                 ? 'An unmatched experience — every project feels personal, impactful, and results-driven.'
-                                : 'Hear it from the people we work with, in their own words.'}
+                                : 'Real videos from our clients and campaigns.'}
                         </p>
                     </FadeUp>
 
@@ -175,17 +175,15 @@ function VideoCard({ v }: { v: VideoTestimonial }) {
                     </button>
                 )}
             </div>
-            <div className="p-3.5 flex items-start justify-between gap-2">
-                <div className="min-w-0">
-                    <p className="text-sm font-medium text-zinc-200 truncate">{v.name}</p>
-                    <p className="text-[12px] text-zinc-400 leading-snug">{v.designation}</p>
-                </div>
+            <div className="p-3.5">
+                <p className="text-sm font-medium text-zinc-200 leading-snug">{v.name}</p>
+                <p className="text-[12px] text-zinc-400 leading-snug">{v.designation}</p>
                 <a
                     href={v.instagramUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`Watch ${v.name} on Instagram`}
-                    className="shrink-0 inline-flex items-center gap-1 text-[12px] text-zinc-400 hover:text-amber-500 pt-0.5"
+                    className="mt-2 inline-flex items-center gap-1 text-[12px] text-zinc-400 hover:text-amber-500"
                 >
                     Instagram <ExternalLink className="w-3 h-3" aria-hidden />
                 </a>

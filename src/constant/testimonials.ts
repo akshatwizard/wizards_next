@@ -60,7 +60,7 @@ export const VIDEO_TESTIMONIALS: VideoTestimonial[] = [
     },
     {
         name: 'Dhanuka Silks',
-        designation: 'Grand launch campaign, behind the scenes',
+        designation: 'Launch campaign, behind the scenes',
         thumbnail: '/video/testimonials/Daxnoagx3YL.webp',
         videoUrl: '/video/testimonials/Daxnoagx3YL.mp4',
         instagramUrl: 'https://www.instagram.com/reel/Daxnoagx3YL/',
