@@ -89,7 +89,10 @@ const subItemVariants: Variants = {
 
 
 function MobileNavItem({ item, onClose }: { item: MenuType; onClose: () => void; }) {
-    const currentPath = usePathname();
+    // Vercel's ISR regeneration of the homepage renders with pathname "/index", while the browser
+    // sees "/"; normalise it so the active-nav markup matches on hydration (React #418, 1 Dec 2026).
+    const rawPath = usePathname();
+    const currentPath = rawPath === "/index" ? "/" : rawPath;
     const [subOpen, setSubOpen] = useState(false);
     const hasSubMenu = item.subMenu && item.subMenu.length > 0;
 

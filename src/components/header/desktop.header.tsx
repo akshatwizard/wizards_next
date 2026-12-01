@@ -54,7 +54,10 @@ const itemVariants: Variants = {
 };
 
 export default function DesktopHeader({ scrolled }: { scrolled: boolean | null; onGetStarted?: () => void }) {
-    const currentPath = usePathname();
+    // Vercel's ISR regeneration of the homepage renders with pathname "/index", while the browser
+    // sees "/"; normalise it so the active-nav markup matches on hydration (React #418, 1 Dec 2026).
+    const rawPath = usePathname();
+    const currentPath = rawPath === "/index" ? "/" : rawPath;
     const [hovered, setHovered] = useState<number | null>(null);
 
     const activePath = (pathname: string | null) => {
