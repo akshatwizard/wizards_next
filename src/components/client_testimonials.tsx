@@ -1,9 +1,9 @@
 'use client'
 
-import React, { ReactNode, useState } from 'react'
+import React, { ReactNode, useEffect, useRef, useState } from 'react'
 import Image from 'next/image'
 import { motion, AnimatePresence } from 'motion/react'
-import { Star, StarHalf } from 'lucide-react'
+import { ExternalLink, Star, StarHalf } from 'lucide-react'
 import { cn } from '@/lib/utils'
 import { Marquee } from '@/components/ui/marquee'
 import { Section, Wrapper } from './ui/sections'
@@ -13,18 +13,20 @@ import { Testimonial, TEXT_TESTIMONIALS, VIDEO_TESTIMONIALS, VideoTestimonial } 
 
 
 export default function Testimonials() {
-    const [tab, setTab] = useState<Tab>('quotes')
+    const hasQuotes = TEXT_TESTIMONIALS.length > 0
+    const hasVideos = VIDEO_TESTIMONIALS.length > 0
+    const [tab, setTab] = useState<Tab>(hasQuotes ? 'quotes' : 'videos')
 
     // No fabricated placeholders — if there's no real testimonial data yet,
     // this section simply doesn't render, rather than showing an empty
     // shell or invented quotes. Add real entries to constant/testimonials.ts
     // and this reappears on its own.
-    if (TEXT_TESTIMONIALS.length === 0 && VIDEO_TESTIMONIALS.length === 0) {
+    if (!hasQuotes && !hasVideos) {
         return null
     }
 
     return (
-        <Section className="relative overflow-hidden bg-[#09090b]">
+        <Section id="testimonials" className="relative overflow-hidden bg-[#09090b]">
             <AnimatedBg />
 
             <Wrapper className="relative z-10">
@@ -47,13 +49,18 @@ export default function Testimonials() {
 
                     <FadeUp delay={0.15}>
                         <p className="text-zinc-200 text-sm font-light max-w-md leading-relaxed">
-                            An unmatched experience — every project feels personal, impactful, and results-driven.
+                            {hasQuotes
+                                ? 'An unmatched experience — every project feels personal, impactful, and results-driven.'
+                                : 'Real videos from our clients and campaigns.'}
                         </p>
                     </FadeUp>
 
-                    <FadeUp delay={0.2}>
-                        <TabSwitcher active={tab} onChange={setTab} />
-                    </FadeUp>
+                    {/* Tabs only when both kinds exist; otherwise show whichever is available. */}
+                    {hasQuotes && hasVideos && (
+                        <FadeUp delay={0.2}>
+                            <TabSwitcher active={tab} onChange={setTab} />
+                        </FadeUp>
+                    )}
                 </div>
 
                 {/* Tab content */}
@@ -107,38 +114,79 @@ function TextCard({ t }: { t: Testimonial }) {
     )
 }
 
+// One video plays at a time: starting a card pauses the others.
+const VIDEO_PLAY_EVENT = 'wizards-testimonial-play'
+
+// Poster-first card: only the small webp cover loads with the page (lazy, fixed 9:16 box,
+// so no layout shift). The mp4 is requested only when the visitor taps play.
 function VideoCard({ v }: { v: VideoTestimonial }) {
+    const ref = useRef<HTMLVideoElement>(null)
+    const [started, setStarted] = useState(false)
+
+    useEffect(() => {
+        const h = (e: Event) => { if ((e as CustomEvent).detail !== v.videoUrl) ref.current?.pause() }
+        window.addEventListener(VIDEO_PLAY_EVENT, h)
+        return () => window.removeEventListener(VIDEO_PLAY_EVENT, h)
+    }, [v.videoUrl])
+
+    const label = `${v.name}, ${v.designation}`
+
     return (
-        <div className="group relative bg-white/4 border border-white/8 rounded-xl overflow-hidden hover:border-amber-600/30 transition-all duration-300 cursor-pointer">
-            <div className="relative aspect-4/3 bg-zinc-900 overflow-hidden">
-                <Image
-                    src={v.thumbnail}
-                    alt={v.name}
-                    fill
-                    className="object-cover opacity-60 group-hover:opacity-80 group-hover:scale-105 transition-all duration-500"
-                />
-                <div className="absolute inset-0 flex items-center justify-center">
-                    <div className="size-10 rounded-full bg-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-200 shadow-lg shadow-amber-900/40">
-                        <svg className="w-4 h-4 fill-black ml-0.5" viewBox="0 0 24 24">
-                            <polygon points="5,3 19,12 5,21" />
-                        </svg>
-                    </div>
-                </div>
-                <div className="absolute bottom-2 right-2 px-1.5 py-0.5 bg-black/70 rounded text-[12px] text-zinc-300 font-medium">
-                    0:45
-                </div>
+        <div className="group relative bg-white/4 border border-white/8 rounded-xl overflow-hidden hover:border-amber-600/30 transition-colors duration-300">
+            <div className="relative aspect-9/16 bg-zinc-900 overflow-hidden">
+                {started ? (
+                    <video
+                        ref={ref}
+                        src={v.videoUrl}
+                        poster={v.thumbnail}
+                        autoPlay
+                        controls
+                        playsInline
+                        preload="auto"
+                        onPlay={() => window.dispatchEvent(new CustomEvent(VIDEO_PLAY_EVENT, { detail: v.videoUrl }))}
+                        aria-label={`Video testimonial: ${label}`}
+                        className="absolute inset-0 w-full h-full object-cover bg-black"
+                    />
+                ) : (
+                    <button
+                        type="button"
+                        onClick={() => setStarted(true)}
+                        aria-label={`Play video: ${label}`}
+                        className="absolute inset-0 w-full h-full cursor-pointer"
+                    >
+                        <Image
+                            src={v.thumbnail}
+                            alt=""
+                            fill
+                            loading="lazy"
+                            sizes="(max-width: 1024px) 50vw, 280px"
+                            className="object-cover opacity-80 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"
+                        />
+                        <span className="absolute inset-0 flex items-center justify-center">
+                            <span className="size-14 rounded-full bg-amber-600 flex items-center justify-center group-hover:scale-110 transition-transform duration-200 shadow-lg shadow-amber-900/40">
+                                <svg className="w-5 h-5 fill-black ml-0.5" viewBox="0 0 24 24" aria-hidden>
+                                    <polygon points="5,3 19,12 5,21" />
+                                </svg>
+                            </span>
+                        </span>
+                        <span className="absolute bottom-2 right-2 px-1.5 py-0.5 bg-black/70 rounded text-[12px] text-zinc-300 font-medium">
+                            {v.duration}
+                        </span>
+                    </button>
+                )}
             </div>
             <div className="p-3.5">
-                <p className="text-xs text-zinc-300 leading-snug mb-2.5 italic">&quot;{v.quote}&quot;</p>
-                <div className="flex items-center gap-2">
-                    <div className="relative size-6 rounded-full overflow-hidden shrink-0 bg-zinc-800">
-                        <Image src={v.thumbnail} alt={v.name} fill className="object-cover" />
-                    </div>
-                    <div>
-                        <p className="text-[12px] font-medium text-zinc-200">{v.name}</p>
-                        <p className="text-[12px] text-zinc-200">{v.designation}</p>
-                    </div>
-                </div>
+                <p className="text-sm font-medium text-zinc-200 leading-snug">{v.name}</p>
+                <p className="text-[12px] text-zinc-400 leading-snug">{v.designation}</p>
+                <a
+                    href={v.instagramUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Watch ${v.name} on Instagram`}
+                    className="mt-2 inline-flex items-center gap-1 text-[12px] text-zinc-400 hover:text-amber-500"
+                >
+                    Instagram <ExternalLink className="w-3 h-3" aria-hidden />
+                </a>
             </div>
         </div>
     )
@@ -258,14 +306,6 @@ function QuotesView() {
 }
 
 function VideosView() {
-    const cols = splitIntoColumns(VIDEO_TESTIMONIALS, 3)
-
-    const config = [
-        { duration: '28s', reverse: false, show: '' },
-        { duration: '34s', reverse: true, show: 'hidden sm:block' },
-        { duration: '30s', reverse: false, show: 'hidden lg:block' },
-    ]
-
     return (
         <motion.div
             key="videos"
@@ -273,22 +313,10 @@ function VideosView() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -12 }}
             transition={{ duration: 0.25 }}
-            className="w-full h-130 lg:h-150 flex gap-3"
+            className="w-full max-w-5xl mx-auto grid grid-cols-2 lg:grid-cols-4 gap-3"
         >
-            {cols.map((col, ci) => (
-                <MaskedColumn key={ci} className={config[ci].show}>
-                    <Marquee
-                        vertical
-                        pauseOnHover
-                        reverse={config[ci].reverse}
-                        className={`h-full`}
-                        style={{ '--duration': config[ci].duration, '--gap': '0.75rem' } as React.CSSProperties}
-                    >
-                        {col.map((v, i) => (
-                            <VideoCard key={i} v={v} />
-                        ))}
-                    </Marquee>
-                </MaskedColumn>
+            {VIDEO_TESTIMONIALS.map((v) => (
+                <VideoCard key={v.videoUrl} v={v} />
             ))}
         </motion.div>
     )
