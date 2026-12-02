@@ -54,7 +54,7 @@ export const POSTS: BlogPost[] = [
         slug: 'google-ads-featured-actions',
         title: 'Google Ads Featured Actions: The New Contact Banner on Your Landing Page',
         metaTitle: 'Google Ads Featured Actions: Landing Page Banner',
-        description: 'Google Ads featured actions add a Call, WhatsApp or Request demo banner to your landing page, on by default for eligible campaigns. How it works and how to opt out',
+        description: 'Google Ads featured actions add a Call, WhatsApp or Request demo banner to your landing page, on by default if eligible. How it works and how to opt out.',
         keyword: 'Google Ads featured actions',
         category: 'Marketing Updates',
         tags: ['Google Ads', 'Search Ads', 'Lead Generation', 'Landing Pages', 'Conversion Tracking'],
