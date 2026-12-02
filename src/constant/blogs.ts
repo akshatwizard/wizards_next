@@ -1192,7 +1192,7 @@ export const POSTS: BlogPost[] = [
         category: 'SEO',
         tags: ['Google Core Update', 'SEO', 'AI Mode'],
         datePublished: '2026-11-13',
-        dateModified: '2026-11-25',
+        dateModified: '2026-12-02',
         readTime: '6 min read',
         excerpt: 'Google’s third core update of 2026 began rolling out on 10 November and can take up to two weeks. Here is what it is, what not to panic about, and the exact steps to check your site once it finishes.',
         cover: '/images/blog/google-november-2026-core-update.png',
@@ -1250,7 +1250,7 @@ export const POSTS: BlogPost[] = [
         ],
         faq: [
             { q: 'When did the Google November 2026 core update start?', a: 'On 10 November 2026 at 10:06 a.m. US Pacific time (about 11:36 p.m. IST), according to the Google Search Status Dashboard.' },
-            { q: 'How long will the November 2026 core update take?', a: 'Google says the rollout may take up to two weeks. If it uses the full time, it would finish around 24 November 2026.' },
+            { q: 'How long did the November 2026 core update take?', a: 'Google said the rollout may take up to two weeks. Its Search Status Dashboard says the rollout was complete as of 24 November 2026, about 13 days and 20 hours after it began.' },
             { q: 'My rankings dropped. Is my site penalised?', a: 'Not necessarily. Google says core updates do not target specific sites or pages. A drop usually means other pages are now seen as more helpful for that search. Wait until the rollout is complete, then compare Search Console data before and after.' },
             { q: 'Should I change my website during the rollout?', a: 'Avoid big changes until the update is complete and you have at least a week of data. Then focus on meaningful improvements to the pages that lost the most, not quick fixes.' },
         ],
