@@ -9,8 +9,8 @@ import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, CompareTable, WcFaq, Wc
 import { WC_NAME, WC_PATH, WC_PRICING_PATH } from "@/constant/wizards_connect";
 import { SITE_URL } from "@/constant/site";
 
-const TITLE = `${WC_NAME} Pricing: Free and ₹999/month WhatsApp Business API Plans`;
-const DESC = "Free: 1 user, 1 number, 1,000 broadcast recipients a month. Paid: ₹999 a month + GST for 10 users, 5 numbers, unlimited and scheduled broadcasts. Meta message charges billed by Meta at 0% markup.";
+const TITLE = `${WC_NAME} Pricing: Free & ₹999/month WhatsApp API`;
+const DESC = "Free: 1 user, 1 number, 1,000 recipients a month. Paid: ₹999/month + GST for 10 users, 5 numbers, unlimited broadcasts. Meta message charges at 0% markup.";
 
 export const metadata: Metadata = {
     title: TITLE,

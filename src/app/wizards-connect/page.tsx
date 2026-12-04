@@ -9,8 +9,8 @@ import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, WcFaq, WcCta } from "@/
 import { WC_NAME, WC_PATH, WC_PRICING_PATH, WC_FEATURES, WC_STEPS, WC_FAQ, WC_SIGNUP_URL } from "@/constant/wizards_connect";
 import { SITE_URL } from "@/constant/site";
 
-const TITLE = `${WC_NAME}: WhatsApp Business API Platform for Indian Businesses`;
-const DESC = "Shared WhatsApp inbox, message templates, broadcasts, CSV contacts import and team logins on the official WhatsApp Business API. Free plan with 1,000 broadcast recipients a month.";
+const TITLE = `${WC_NAME}: WhatsApp Business API Platform for India`;
+const DESC = "Shared WhatsApp inbox, templates, broadcasts, CSV contact import and team logins on the official WhatsApp Business API. Free plan: 1,000 recipients a month.";
 
 export const metadata: Metadata = {
     title: TITLE,
