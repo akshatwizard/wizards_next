@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
+import { hyderabadServiceAnswer } from '@/constant/answers'
 import HydCityServicePage, { HydCityServiceConfig } from '@/components/city/hyd_city_service_page'
 import { webDevServicesOffered, WebDevServiceProcess, WebDevServiceFAQ } from '@/constant/services_data'
 import { HYDERABAD_WEB_CLIENTS } from '@/constant/hyderabad'
@@ -18,6 +19,7 @@ const config: HydCityServiceConfig = {
     serviceName: 'Website Development',
     h1: <>Website Development for Clinics in <span className="text-amber-600 font-sora!">Hyderabad</span></>,
     intro: 'Website development for Hyderabad clinics and doctors — fast, mobile-first clinic sites, doctor websites with appointment booking, and the SEO to help patients find them. We are based in Varanasi and build and look after these sites remotely. Current Hyderabad websites include Clinica Derm (WordPress and SEO since August 2024), Dr Ankita Chauhan’s site with booking that pays into her own payment gateway, and Dr. K. Shilpi Reddy’s website alongside her social, video and ads work.',
+    answer: hyderabadServiceAnswer('Website development'),
     points: [
         { title: 'Built to take bookings, not just look good', body: 'Dr Ankita Chauhan’s website includes an appointment booking system paid into her own payment gateway — so enquiries become consultations on the practice’s terms.' },
         { title: 'The site and the SEO stay together', body: 'For Clinica Derm we have managed the WordPress site and full-scope SEO as one engagement since August 2024, which is what moved average search position from the mid-30s to single digits.' },

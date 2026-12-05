@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { AdsManagementServicesOffered, AdsManagementProcess, AdsManagementFAQ } from '@/constant/services_data'
 
@@ -19,6 +20,7 @@ const config: CityServiceConfig = {
     serviceName: 'Google Ads Management',
     h1: <>Google Ads Agency in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Google Ads management for Varanasi businesses, run by our own team from Shivpurwa: account setup under your business, keyword research around what Banaras customers actually search, Search, Display and Shopping campaigns, weekly optimisation and a plain monthly report on spend and enquiries.',
+    answer: varanasiServiceAnswer('Google Ads management'),
     points: [
         { title: 'Your account, your data', body: 'The Google Ads account is set up under your business and you keep ownership; we manage access. Conversion tracking on your website or store is set up first, so every rupee is measured against calls, WhatsApp chats, enquiries or orders.' },
         { title: 'Local searches, not broad guesses', body: 'Campaigns are built around high-intent local searches such as a product or service plus “Varanasi” or “near me”, with location targeting and negative keywords so the budget goes to people who can actually visit or order.' },

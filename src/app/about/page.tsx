@@ -4,6 +4,7 @@ import { ChevronRight, ArrowRight, ExternalLink, Zap, Users, Target, ShieldCheck
 import { Section, Wrapper } from "@/components/ui/sections";
 import { FadeUp } from "@/components/ui/motion_components";
 import { SectionBadge } from "@/components/services/section_badge";
+import { SITE_URL, FOUNDERS } from "@/constant/site";
 
 export const metadata: Metadata = {
     title: "About Wizards Next LLP: Ravi Khetan & Akshat Agrawal",
@@ -13,9 +14,30 @@ export const metadata: Metadata = {
     },
 };
 
+// Person entities for the two founders named in this page's title and description.
+// Only published facts: name, title, employer, and that the firm was founded in
+// June 2023 as a joint venture. No personal profile links are published, so none are listed.
+const founderJsonLd = FOUNDERS.map((f) => ({
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": f.id,
+    name: f.name,
+    jobTitle: f.jobTitle,
+    url: `${SITE_URL}/about`,
+    description: `${f.name} is ${f.jobTitle === "Founder & MD" ? "a founder and the managing director" : "the CTO and a co-founder"} of Wizards Next LLP, a digital marketing and web development agency in Varanasi, Uttar Pradesh, founded in June 2023.`,
+    worksFor: { "@id": `${SITE_URL}/#organization` },
+}));
+
 export default function AboutPage() {
     return (
         <main>
+            {founderJsonLd.map((j) => (
+                <script
+                    key={j["@id"]}
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{ __html: JSON.stringify(j).replace(/</g, "\\u003c") }}
+                />
+            ))}
             {/* Hero */}
             <Section className="relative overflow-hidden">
                 <div

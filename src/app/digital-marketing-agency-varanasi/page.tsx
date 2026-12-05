@@ -1,3 +1,5 @@
+import AnswerBlock from '@/components/answer_block'
+import { VARANASI_ANSWER } from '@/constant/answers'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { MapPin, Phone, Mail, Clock, ArrowRight } from 'lucide-react'
@@ -121,6 +123,7 @@ export default function VaranasiPage() {
                     <p className="text-zinc-200 text-[15px] font-light leading-relaxed max-w-2xl">
                         Wizards Next LLP is a Varanasi-based digital marketing and web development agency. We help local retailers, brands, institutions and professionals get found on Google, grow on Instagram and turn online attention into calls, WhatsApp enquiries and walk-ins — from our office in Shivpurwa.
                     </p>
+                    <AnswerBlock>{VARANASI_ANSWER}</AnswerBlock>
                     <div className="flex flex-wrap gap-3">
                         <Link href="/book" className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-5 py-2.5 text-[13px] font-medium text-zinc-950 hover:bg-amber-500">
                             Book a free exploration call <ArrowRight size={14} />

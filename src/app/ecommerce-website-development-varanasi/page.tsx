@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { EcommerceDevServicesOffered, EcommerceDevProcess, EcommerceDevFAQ } from '@/constant/services_data'
 
@@ -19,6 +20,7 @@ const config: CityServiceConfig = {
     serviceName: 'E-commerce Website Development',
     h1: <>E-commerce Website Development in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Online stores for Varanasi businesses, built by our own team in Shivpurwa: catalogue and categories, Razorpay payments, cash on delivery, shipping rules and a mobile-first checkout. For Girdhar Das and Sons, a 55-year-old Varanasi kitchenware and home-appliance retailer, we turned a catalogue-only website into a working store in December 2025, and it now takes orders from across India every day.',
+    answer: varanasiServiceAnswer('E-commerce website development'),
     points: [
         { title: 'Payments that do not lose orders', body: 'On the Girdhar Das and Sons store, orders are created only after Razorpay confirms the payment on the server through a webhook, so an order is never lost because a customer closed the browser. Cash on delivery runs alongside online payment.' },
         { title: 'Built for phones and for real shipping', body: 'Real visitor traffic on that store runs 64.5% mobile, so the design and checkout are built and tested mobile-first. Orders range from a ₹100 spice tin to a ₹20,000 appliance, and from 100 g to 45 kg, so shipping rules have to handle both.' },

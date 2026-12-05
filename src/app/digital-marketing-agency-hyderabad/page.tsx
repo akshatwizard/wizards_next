@@ -1,3 +1,5 @@
+import AnswerBlock from '@/components/answer_block'
+import { HYDERABAD_ANSWER } from '@/constant/answers'
 import { Metadata } from 'next'
 import Link from 'next/link'
 import { Phone, ArrowRight } from 'lucide-react'
@@ -93,6 +95,7 @@ export default function HyderabadPage() {
                     <p className="text-zinc-200 text-[15px] font-light leading-relaxed max-w-2xl">
                         Wizards Next works with doctors, clinics and businesses in Hyderabad, Telangana, India on SEO, websites, social media and ads. We are based in Varanasi and serve Hyderabad clients remotely — no local office, just the same team, process and reporting our Hyderabad clients already rely on.
                     </p>
+                    <AnswerBlock>{HYDERABAD_ANSWER}</AnswerBlock>
                     <div className="flex flex-wrap gap-3">
                         <Link href="/book" className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-5 py-2.5 text-[13px] font-medium text-zinc-950 hover:bg-amber-500">
                             Book a free exploration call <ArrowRight size={14} />

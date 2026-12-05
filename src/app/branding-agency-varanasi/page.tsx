@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { BrandCreationServicesOffered, BrandCreationProcess, BrandCreationFAQ } from '@/constant/services_data'
 
@@ -19,6 +20,7 @@ const config: CityServiceConfig = {
     serviceName: 'Branding & Brand Identity',
     h1: <>Branding Agency in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Brand identity design for Varanasi businesses, done by our own team in Shivpurwa: a logo with icon and wordmark versions, a colour and typography system, brand guidelines and print-ready stationery. Because the same team also builds websites and runs social media, the identity is designed to work on a shop sign, a visiting card, an Instagram reel and a product page alike.',
+    answer: varanasiServiceAnswer('Branding and brand identity design'),
     points: [
         { title: 'A system, not just a logo file', body: 'You get a primary logo with icon and wordmark variations, a documented palette and type scale, usage rules and stationery templates, so every printer, signboard maker and future designer stays on-brand.' },
         { title: 'Refresh or start fresh', body: 'Many Banaras businesses have decades of recognition in their name. Where that recognition is worth keeping, we evolve the existing mark rather than replace it, and we can build just the system around a logo you already have.' },

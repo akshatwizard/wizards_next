@@ -1,3 +1,4 @@
+import AnswerBlock from '@/components/answer_block'
 import Link from 'next/link'
 import { Phone, ArrowRight } from 'lucide-react'
 import { Section, Wrapper } from '@/components/ui/sections'
@@ -20,6 +21,7 @@ export type HydCityServiceConfig = {
     serviceName: string
     h1: React.ReactNode
     intro: string
+    answer?: string // short quotable answer block shown under the intro
     points: { title: string; body: string }[]
     clientSlugs: string[]
     clientsHeading?: string
@@ -73,6 +75,7 @@ export default function HydCityServicePage({ c }: { c: HydCityServiceConfig }) {
                     </nav>
                     <h1 className="tracking-tight text-zinc-100 leading-tight text-3xl md:text-4xl lg:text-5xl font-medium max-w-3xl">{c.h1}</h1>
                     <p className="text-zinc-200 text-[15px] font-light leading-relaxed max-w-2xl">{c.intro}</p>
+                    {c.answer && <AnswerBlock>{c.answer}</AnswerBlock>}
                     <div className="flex flex-wrap gap-3">
                         <Link href="/book" className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-5 py-2.5 text-[13px] font-medium text-zinc-950 hover:bg-amber-500">
                             Book a free exploration call <ArrowRight size={14} />

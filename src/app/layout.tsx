@@ -8,7 +8,7 @@ import { cn } from "@/lib/utils";
 import Footer from "@/components/footer";
 import WhatsAppButton from "@/components/whatsapp_button";
 import FirstTouch from "@/components/analytics/first_touch";
-import { SITE_URL, BUSINESS, GA_MEASUREMENT_ID, SAME_AS, HAS_MAP } from "@/constant/site";
+import { SITE_URL, BUSINESS, GA_MEASUREMENT_ID, SAME_AS, HAS_MAP, FOUNDERS } from "@/constant/site";
 
 // W48-4 (26 Nov 2026): Geist is only the html/body fallback (div/p/span/a use Poppins, headings Sora),
 // so it is not preloaded; it still loads on demand where used. Frees a high-priority request for the render-blocking CSS.
@@ -32,6 +32,18 @@ export const metadata: Metadata = {
   // metadata export untouched by this.
   title: "Wizards Next LLP | Digital Marketing & Web Development",
   description: BUSINESS.description,
+  // SEO audit 2 Dec 2026: 81 pages had no Open Graph / Twitter tags. Site-wide
+  // defaults; the share image comes from src/app/opengraph-image.png and
+  // twitter-image.png. Pages and blog posts that set their own openGraph/twitter
+  // keep them (Next merges per key, the page value wins).
+  openGraph: {
+    type: "website",
+    siteName: BUSINESS.name,
+    locale: "en_IN",
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 // Organization / LocalBusiness structured data, emitted once here so it
@@ -51,6 +63,8 @@ const organizationJsonLd = {
   telephone: BUSINESS.telephone,
   email: BUSINESS.email,
   foundingDate: BUSINESS.foundingDate,
+  // Founders (full Person entities on /about).
+  founder: FOUNDERS.map((f) => ({ "@type": "Person", "@id": f.id, name: f.name, jobTitle: f.jobTitle, url: `${SITE_URL}/about` })),
   sameAs: SAME_AS,
   address: {
     "@type": "PostalAddress",

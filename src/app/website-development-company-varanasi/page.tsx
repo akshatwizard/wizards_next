@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { webDevServicesOffered, WebDevServiceProcess, WebDevServiceFAQ } from '@/constant/services_data'
 
@@ -16,6 +17,7 @@ const config: CityServiceConfig = {
     serviceName: 'Website Development',
     h1: <>Website Development Company in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Website development for Varanasi businesses, institutions and online stores — fast, mobile-first websites, e-commerce with online payments and COD, and secure member portals, built to turn visits into calls, WhatsApp enquiries and orders. Our oldest Varanasi website partnership goes back to 2013.',
+    answer: varanasiServiceAnswer('Website development'),
     points: [
         { title: 'Building in Varanasi since 2013', body: 'Harish Chandra Post Graduate College’s website has been with our team since 2013 — carrying a 160-year-old Varanasi institution online.' },
         { title: 'E-commerce that actually sells', body: 'For Girdhar Das and Sons we activated online payments, cash on delivery and shipping across India in December 2025; the store now gets orders from across the country every day.' },

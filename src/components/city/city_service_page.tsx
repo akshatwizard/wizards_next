@@ -10,6 +10,7 @@ import ServiceCTA from '@/components/services/service_cta'
 import { clients } from '@/constant/clients'
 import { VARANASI_CLIENTS } from '@/constant/varanasi'
 import { SITE_URL, BUSINESS } from '@/constant/site'
+import AnswerBlock from '@/components/answer_block'
 import { ServiceFAQType, ServicesOfferedTypes, ServiceProcessType } from '@/types/service.types'
 
 // Varanasi city + service landing page (e.g. /seo-services-varanasi).
@@ -21,6 +22,7 @@ export type CityServiceConfig = {
     serviceName: string // used in schema + breadcrumb, e.g. "SEO Services"
     h1: React.ReactNode
     intro: string
+    answer?: string // short quotable answer block shown under the intro
     points: { title: string; body: string }[]
     // Real Varanasi clients to show; defaults to VARANASI_CLIENTS tagged with serviceSlug.
     clientSlugs?: string[]
@@ -73,6 +75,7 @@ export default function CityServicePage({ c }: { c: CityServiceConfig }) {
                     </nav>
                     <h1 className="tracking-tight text-zinc-100 leading-tight text-3xl md:text-4xl lg:text-5xl font-medium max-w-3xl">{c.h1}</h1>
                     <p className="text-zinc-200 text-[15px] font-light leading-relaxed max-w-2xl">{c.intro}</p>
+                    {c.answer && <AnswerBlock>{c.answer}</AnswerBlock>}
                     <div className="flex flex-wrap gap-3">
                         <Link href="/book" className="inline-flex items-center gap-2 rounded-lg bg-amber-600 px-5 py-2.5 text-[13px] font-medium text-zinc-950 hover:bg-amber-500">
                             Book a free exploration call <ArrowRight size={14} />

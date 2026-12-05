@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { SocialMediaServicesOffered, SocialMediaProcess, SocialMediaFAQ } from '@/constant/services_data'
 
@@ -16,6 +17,7 @@ const config: CityServiceConfig = {
     serviceName: 'Social Media Marketing',
     h1: <>Social Media Marketing Agency in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Social media planning and management for Varanasi businesses — content pillars, a monthly calendar, reels and posts, scheduled publishing and real replies to comments and DMs on Instagram, Facebook and LinkedIn. Run from our office in Shivpurwa by the team that built Dhanuka Silks and GNSR Textiles on Instagram from zero followers.',
+    answer: varanasiServiceAnswer('Social media marketing'),
     points: [
         { title: 'Shot and planned in Varanasi', body: 'Our team is in Varanasi, so shoots, store visits and strategy meetings happen face to face — the actual store, the actual products, the actual people behind the counter.' },
         { title: 'Planning and management, one job', body: 'Content pillars and the calendar sit with the same team that publishes and answers your comments and DMs, so every post serves a purpose rather than filling a slot.' },

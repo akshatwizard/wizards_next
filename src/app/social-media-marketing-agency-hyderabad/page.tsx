@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
+import { hyderabadServiceAnswer } from '@/constant/answers'
 import HydCityServicePage, { HydCityServiceConfig } from '@/components/city/hyd_city_service_page'
 import { SocialMediaServicesOffered, SocialMediaProcess, SocialMediaFAQ } from '@/constant/services_data'
 import { HYDERABAD_SOCIAL_CLIENTS } from '@/constant/hyderabad'
@@ -18,6 +19,7 @@ const config: HydCityServiceConfig = {
     serviceName: 'Social Media Marketing',
     h1: <>Social Media Marketing for Doctors &amp; Clinics in <span className="text-amber-600 font-sora!">Hyderabad</span></>,
     intro: 'Social media planning and management for Hyderabad doctors and clinics — content pillars, a monthly calendar, patient-education reels and posts, scheduled publishing and real replies to comments and DMs. We are based in Varanasi and work with Hyderabad practices remotely. This is the same team that took Dr. K. Shilpi Reddy from a comparatively lower-visibility clinical profile in 2023 to 419,000+ Instagram followers and 1.28 million YouTube subscribers, and that built Dr Ankita Chauhan’s presence from zero posts and zero followers.',
+    answer: hyderabadServiceAnswer('Social media marketing'),
     points: [
         { title: 'A weekly rhythm, not a burst', body: 'Calendars are planned with the doctor, then shot, published and replied to on a fixed weekly cadence — the same discipline behind Dr. K. Shilpi Reddy’s growth since 2023.' },
         { title: 'Guideline-aware, in the doctor’s voice', body: 'Captions and scripts are written in the doctor’s voice and reviewed with medical advertising guidelines in mind. Medical facts come from you; we handle the production and the page.' },

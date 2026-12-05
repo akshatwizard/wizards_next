@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { SEOConsultancyServicesOffered, SEOConsultancyProcess, SEOConsultancyFAQ } from '@/constant/services_data'
 
@@ -16,6 +17,7 @@ const config: CityServiceConfig = {
     serviceName: 'SEO Services',
     h1: <>SEO Services in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'SEO and local SEO for Varanasi businesses — a technical and content audit, two-level keyword research, pages with real depth, structured data and Google Business Profile work, so people in Varanasi find you on Google Search and Maps. Reported on rankings, traffic and the enquiries that come from search.',
+    answer: varanasiServiceAnswer('SEO services'),
     points: [
         { title: 'Why Varanasi data undercounts', body: 'Keyword tools routinely show near-zero volume for real, common searches at the city level. We pair national-level benchmarks with local-intent mapping instead of reading that as “no demand”.' },
         { title: 'Depth is the differentiator', body: 'Competitor sites across Varanasi tend to be thin, single-page efforts. Genuinely useful pages, written with your input, are what earn rankings here.' },

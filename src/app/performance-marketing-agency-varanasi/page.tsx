@@ -1,4 +1,5 @@
 import { Metadata } from 'next'
+import { varanasiServiceAnswer } from '@/constant/answers'
 import CityServicePage, { CityServiceConfig } from '@/components/city/city_service_page'
 import { PerformanceMarketingServicesOffered, PerformanceMarketingProcess, PerformanceMarketingFAQ } from '@/constant/services_data'
 
@@ -16,6 +17,7 @@ const config: CityServiceConfig = {
     serviceName: 'Performance Marketing',
     h1: <>Performance Marketing Agency in <span className="text-amber-600 font-sora!">Varanasi</span></>,
     intro: 'Performance marketing for Varanasi businesses — deciding which paid channels deserve your budget, building Google and Meta campaigns with our hands-on ads team, shifting spend toward what converts every week, and reporting cost per result without vanity metrics.',
+    answer: varanasiServiceAnswer('Performance marketing'),
     points: [
         { title: 'Strategy and execution, one team', body: 'Budget and channel decisions sit with the same team that builds and optimises your Google and Meta campaigns — and produces the creative they run.' },
         { title: 'Funnel-first planning', body: 'Paid media is planned against where it actually fits in your customer’s journey — enquiries, WhatsApp chats, store visits or online orders — not bought as a generic tactic.' },

@@ -49,3 +49,12 @@ export const SAME_AS = [
 ];
 
 export const HAS_MAP = `https://www.google.com/maps/search/?api=1&query=${BUSINESS.latitude},${BUSINESS.longitude}`;
+
+// Founders, as named and titled on /about (title, meta description) and the team
+// list. Ravi Khetan's title "Founder & MD" is the one he gave on 27 Nov 2026;
+// /about still shows "CEO & Founder". No personal profile URLs are published, so
+// none are listed in sameAs. Used for Person JSON-LD (layout founder refs + /about).
+export const FOUNDERS = [
+    { slug: "ravi-khetan", name: "Ravi Khetan", jobTitle: "Founder & MD" },
+    { slug: "akshat-agrawal", name: "Akshat Agrawal", jobTitle: "CTO & Co-Founder" },
+].map((f) => ({ ...f, id: `${SITE_URL}/about#${f.slug}` }));

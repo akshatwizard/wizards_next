@@ -1,5 +1,6 @@
 import { Metadata } from 'next'
 import Link from 'next/link'
+import { hyderabadServiceAnswer } from '@/constant/answers'
 import HydCityServicePage, { HydCityServiceConfig } from '@/components/city/hyd_city_service_page'
 import { SEOConsultancyServicesOffered, SEOConsultancyProcess, SEOConsultancyFAQ } from '@/constant/services_data'
 import { HYDERABAD_SEO_CLIENTS } from '@/constant/hyderabad'
@@ -18,6 +19,7 @@ const config: HydCityServiceConfig = {
     serviceName: 'SEO Services',
     h1: <>SEO Services for Clinics in <span className="text-amber-600 font-sora!">Hyderabad</span></>,
     intro: 'SEO for Hyderabad clinics and doctor websites — a technical and content audit, keyword research around what patients in the city actually search, treatment and condition pages with real depth, structured data and Google Business Profile work. We are based in Varanasi and deliver this remotely. For Clinica Derm in Banjara Hills, average Google search position moved from the mid-30s in May 2025 to single digits by March 2026, and has held page one since (Google Search Console).',
+    answer: hyderabadServiceAnswer('SEO services'),
     points: [
         { title: 'Pages built around real Hyderabad searches', body: 'Keyword research is done with the clinic, then layered against competitor pages, so new treatment and condition content follows real demand — not guesswork.' },
         { title: 'Search and Maps together', body: 'Technical SEO, schema and content on the website, plus Google Business Profile setup and optimisation where it is part of the engagement, so patients can find you in both Search and Maps.' },
