@@ -5,7 +5,7 @@ import { FadeUp } from "@/components/ui/motion_components";
 import { PageHeading } from "@/components/ui/headings";
 import { SectionBadge } from "@/components/services/section_badge";
 import { SectionHeading } from "@/components/services/section_heading";
-import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, WcFaq, WcCta } from "@/components/wizards_connect/wc_sections";
+import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, WcFaq, WcCta, MainSiteNote } from "@/components/wizards_connect/wc_sections";
 import { WC_NAME, WC_PATH, WC_PRICING_PATH, WC_FEATURES, WC_STEPS, WC_FAQ, WC_SIGNUP_URL } from "@/constant/wizards_connect";
 import { SITE_URL } from "@/constant/site";
 
@@ -54,6 +54,7 @@ export default function WizardsConnectPage() {
                             {WC_NAME} is a WhatsApp Business API platform for Indian small businesses, built by Wizards Next in Varanasi. One shared inbox for your team, Meta-approved templates, broadcasts to opted-in customers, contacts import and team logins, on your own WhatsApp Business number.
                         </p>
                         <div className="mt-7"><CtaButtons /></div>
+                        <MainSiteNote />
                         <p className="mt-4 text-zinc-400 text-[12.5px]">Free plan: 1,000 broadcast recipients a month. Paid: ₹999 a month + GST. <Link href={WC_PRICING_PATH} className="text-amber-500 hover:underline">See pricing</Link></p>
                     </FadeUp>
                 </Wrapper>

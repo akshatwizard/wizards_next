@@ -5,7 +5,7 @@ import { FadeUp } from "@/components/ui/motion_components";
 import { PageHeading } from "@/components/ui/headings";
 import { SectionBadge } from "@/components/services/section_badge";
 import { SectionHeading } from "@/components/services/section_heading";
-import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, CompareTable, WcFaq, WcCta } from "@/components/wizards_connect/wc_sections";
+import { Crumbs, CtaButtons, PlanCards, MetaChargesNote, CompareTable, WcFaq, WcCta, MainSiteNote } from "@/components/wizards_connect/wc_sections";
 import { WC_NAME, WC_PATH, WC_PRICING_PATH } from "@/constant/wizards_connect";
 import { SITE_URL } from "@/constant/site";
 
@@ -36,6 +36,7 @@ export default function WizardsConnectPricingPage() {
                         </PageHeading>
                         <div className="mt-5 max-w-2xl"><MetaChargesNote /></div>
                         <div className="mt-7"><CtaButtons /></div>
+                        <MainSiteNote pricing />
                     </FadeUp>
                     <PlanCards />
                 </Wrapper>

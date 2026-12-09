@@ -5,6 +5,8 @@ export const WC_NAME = "Wizards Connect";
 export const WC_PATH = "/wizards-connect";
 export const WC_PRICING_PATH = "/wizards-connect/pricing";
 export const WC_APP_URL = "https://connect.wizards.co.in";
+// Main public Wizards Connect website (Ravi, 9 Dec 2026: connect.wizards.co.in is the main page).
+export const WC_SITE_PRICING_URL = WC_APP_URL + "/pricing";
 // The app creates a free workspace on first OTP login, so login = signup.
 export const WC_SIGNUP_URL = "https://connect.wizards.co.in/login";
 export const WC_WHATSAPP = "+91 80721 99651";

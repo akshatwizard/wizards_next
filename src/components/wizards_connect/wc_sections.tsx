@@ -6,7 +6,7 @@ import { Section, Wrapper } from "@/components/ui/sections";
 import { FadeUp } from "@/components/ui/motion_components";
 import { SectionBadge } from "@/components/services/section_badge";
 import { SectionHeading } from "@/components/services/section_heading";
-import { WC_NAME, WC_PLANS, WC_COMPARE_ROWS, WC_FAQ, WC_SIGNUP_URL, WC_WHATSAPP, WC_WHATSAPP_URL, WC_PRICING_PATH, WC_PATH } from "@/constant/wizards_connect";
+import { WC_NAME, WC_PLANS, WC_COMPARE_ROWS, WC_FAQ, WC_SIGNUP_URL, WC_WHATSAPP, WC_WHATSAPP_URL, WC_PRICING_PATH, WC_PATH, WC_APP_URL, WC_SITE_PRICING_URL } from "@/constant/wizards_connect";
 
 export function Crumbs({ items }: { items: { href?: string; label: string }[] }) {
     return (
@@ -27,10 +27,25 @@ export function CtaButtons({ center = false }: { center?: boolean }) {
             <a href={WC_SIGNUP_URL} className="bg-amber-600 hover:bg-amber-700 active:scale-[0.98] transition-all duration-200 text-black text-[13px] font-semibold px-6 py-2.5 rounded-[9px]">
                 Start free
             </a>
+            <a href={WC_APP_URL} className="inline-flex items-center border border-zinc-700 hover:border-amber-600/60 text-zinc-100 text-[13px] font-medium px-5 py-2.5 rounded-[9px] transition-colors">
+                Visit connect.wizards.co.in
+            </a>
             <a href={WC_WHATSAPP_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-zinc-700 hover:border-amber-600/60 text-zinc-100 text-[13px] font-medium px-5 py-2.5 rounded-[9px] transition-colors">
                 <MessageCircle size={15} /> WhatsApp {WC_WHATSAPP}
             </a>
         </div>
+    );
+}
+
+// Contextual link to the main Wizards Connect website (connect.wizards.co.in).
+export function MainSiteNote({ pricing = false }: { pricing?: boolean }) {
+    const href = pricing ? WC_SITE_PRICING_URL : WC_APP_URL;
+    const label = pricing ? "connect.wizards.co.in/pricing" : "connect.wizards.co.in";
+    return (
+        <p className="mt-4 text-zinc-300 text-[13.5px] leading-relaxed font-light">
+            {pricing ? "See the pricing page on the main Wizards Connect website: " : "Features, how it works, use cases, video tutorials and pricing are on the main Wizards Connect website: "}
+            <a href={href} className="text-amber-500 hover:underline">{label}</a>
+        </p>
     );
 }
 
