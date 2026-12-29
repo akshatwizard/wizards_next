@@ -51,6 +51,245 @@ export type BlogPost = {
 
 export const POSTS: BlogPost[] = [
     {
+        "slug": "digital-marketing-cost-varanasi",
+        "title": "Digital Marketing Cost in Varanasi: What Affects the Price and How to Compare Agency Quotes",
+        "metaTitle": "Digital Marketing Cost in Varanasi: Buyer’s Guide",
+        "description": "Understand digital marketing cost in Varanasi: SEO, ads and social media budget factors, what to include in a brief, and how to compare agency quotes.",
+        "keyword": "digital marketing cost in Varanasi",
+        "category": "Buyer’s Guide",
+        "tags": [
+            "Buyer’s Guide",
+            "Digital Marketing",
+            "Varanasi",
+            "Hyderabad",
+            "SEO",
+            "Google Ads",
+            "Social Media"
+        ],
+        "datePublished": "2026-12-29",
+        "dateModified": "2026-12-29",
+        "readTime": "9 min read",
+        "excerpt": "A practical guide for business owners in Varanasi and Hyderabad: separate agency fees from ad spend, understand what changes the cost of SEO, ads and social media, and compare proposals on the same basis.",
+        "cover": "/images/blog/digital-marketing-cost-varanasi.png",
+        "body": [
+            {
+                "p": "**Quick answer:** the digital marketing cost in Varanasi depends on which services you need, how much content and website work they involve, and how much you spend on advertising. Ask every agency to separate its own fee, your advertising spend and one-time setup costs. At Wizards Next LLP, as listed on our Varanasi and Hyderabad pages, social media management starts from ₹15,000 a month, and ad budgets are separate."
+            },
+            {
+                "p": "Two proposals with the same heading, “digital marketing”, can include very different work. One may cover a monthly set of designed posts; another may also include video shoots, SEO, advertising and replies to customers. This guide explains how to read those proposals and choose a scope that fits your business."
+            },
+            {
+                "h2": "What is included in the digital marketing cost in Varanasi?"
+            },
+            {
+                "p": "Start by splitting the total into its parts. If a quote gives you only one combined number, ask the agency to itemise it. Otherwise it is difficult to tell how much goes to the agency and how much goes to advertising or other suppliers."
+            },
+            {
+                "figure": {
+                    "src": "/images/blog/digital-marketing-cost-varanasi-budget-parts.webp",
+                    "alt": "Diagram of six parts of a digital marketing budget: agency fee, advertising spend, one-time setup, content production, tools and messaging, and taxes and extras",
+                    "caption": "Separate each part of the budget before comparing two agency proposals. Diagram by Wizards Next LLP.",
+                    "width": 1200,
+                    "height": 964
+                }
+            },
+            {
+                "ul": [
+                    "**Agency fee:** the recurring charge for planning, carrying out and reporting on the agreed work.",
+                    "**Advertising spend:** the amount paid to platforms such as Google or Meta to show your ads. Confirm who makes the payment and where you can see the billing history.",
+                    "**One-time setup:** work such as building a landing page, fixing a website or setting up conversion tracking.",
+                    "**Production and third-party costs:** photo or video shoots, software subscriptions, hosting and messaging services.",
+                    "**Taxes:** check whether each amount is quoted before or after GST."
+                ]
+            },
+            {
+                "h2": "Which factors change an agency’s quote?"
+            },
+            {
+                "h3": "The services and platforms you choose"
+            },
+            {
+                "p": "Managing one social media account is a different job from managing several platforms while also running ads and improving a website. Each additional service needs planning, production and review. List your essential services separately from the ones you could add later."
+            },
+            {
+                "h3": "The amount and type of content"
+            },
+            {
+                "p": "A designed graphic, a product photograph and a filmed reel need different work. Ask how many of each you will receive, whether the agency will visit your premises, how many rounds of revisions are included, and who writes captions. If you need content in Hindi, English or Telugu, specify the languages in your brief."
+            },
+            {
+                "h3": "The current state of your website and accounts"
+            },
+            {
+                "p": "An agency can usually scope work more accurately if it first looks at your website, social accounts and existing campaigns. Missing product pages, a slow mobile site or absent tracking may need attention before a campaign starts. Ask which of these tasks are included and which would be a separate project."
+            },
+            {
+                "h3": "The locations, customers and competition"
+            },
+            {
+                "p": "A shop serving nearby neighbourhoods needs a different plan from a business selling across India. Advertising costs on search platforms depend on an auction, so the searches you target, the locations you choose and the other advertisers bidding for them all affect what you pay. Google explains this in its guide to [how the Google Ads auction works](https://support.google.com/google-ads/answer/6366577?hl=en)."
+            },
+            {
+                "h3": "Who handles enquiries after they arrive"
+            },
+            {
+                "p": "Some proposals end when a post is published or an ad brings in a message. Others include replying to comments and direct messages. Decide whether your own staff or the agency will respond, who follows up on calls, and what happens outside working hours."
+            },
+            {
+                "h2": "How do SEO, Google Ads and social media costs differ?"
+            },
+            {
+                "figure": {
+                    "src": "/images/blog/digital-marketing-cost-varanasi-channels.webp",
+                    "alt": "Diagram matching four marketing goals to SEO, Google Ads, social media and paid social ads",
+                    "caption": "Match the first service you buy to the main result you want. Diagram by Wizards Next LLP.",
+                    "width": 1200,
+                    "height": 756
+                }
+            },
+            {
+                "h3": "SEO cost"
+            },
+            {
+                "p": "An SEO quote should explain what will be audited, which pages will be improved, what content will be written and who will implement technical changes. The number of pages and the condition of the website affect the scope. Google’s advice on [hiring an SEO](https://developers.google.com/search/docs/fundamentals/do-i-need-seo) warns against anyone who claims to guarantee rankings. Read more about [SEO services in Varanasi](/seo-services-varanasi), [SEO services in Hyderabad](/seo-services-hyderabad) and our [SEO consultancy](/services/seo-consultancy)."
+            },
+            {
+                "h3": "Google Ads and Meta Ads cost"
+            },
+            {
+                "p": "For paid advertising, ask for the management fee and the advertising budget on separate lines. The proposal should also say whether it includes ad creative, landing pages and conversion tracking. See how our [Google Ads and Meta Ads management](/services/google-meta-ads-management) and [Google Ads service in Varanasi](/google-ads-agency-varanasi) fit into this. Before ads go live, check that you can record the calls, messages, forms or bookings that matter; our guide to [booking conversion goals in Google Ads](/blog/google-ads-book-appointment-conversion-goal) covers one way to do that."
+            },
+            {
+                "h3": "Social media cost"
+            },
+            {
+                "p": "Compare social media packages by the actual deliverables: the platforms covered, posts, reels, shoots, captions, scheduling and community replies. Wizards Next publishes the same starting price for social media management on its Varanasi and Hyderabad pages: ₹15,000 a month, with advertising budgets separate. Every plan is scoped to the business’s goals. Details are on our [social media marketing in Varanasi](/social-media-marketing-agency-varanasi) and [social media marketing in Hyderabad](/social-media-marketing-agency-hyderabad) pages."
+            },
+            {
+                "h2": "How to plan a digital marketing budget for a local business"
+            },
+            {
+                "p": "Write down the business outcome you want before choosing channels. “More enquiries for bridal sarees”, “more appointment requests” and “more online orders” lead to different plans. The following examples are illustrations of how to think about scope, not descriptions of client campaigns."
+            },
+            {
+                "ul": [
+                    "**A Varanasi retail or saree shop:** check whether customers mainly need to see products, find the shop or order online. Product photography and social content may help with discovery, while an online catalogue or store needs website work. See [e-commerce website development in Varanasi](/ecommerce-website-development-varanasi) if online orders are the goal.",
+                    "**A local service business in Varanasi:** list the services you want calls for and the areas you serve. A clear page for each main service, accurate business information and a simple way to call or message can be the starting point.",
+                    "**A clinic in Hyderabad:** decide whether the priority is explaining treatments on the website, appearing for relevant searches or publishing doctor-led content. Ask how the agency reviews medical claims and protects patient privacy. See [healthcare digital marketing in Hyderabad](/healthcare-digital-marketing-hyderabad)."
+                ]
+            },
+            {
+                "p": "If your budget is limited, start with one or two services tied to your main goal. Keep enough of the total budget aside for the advertising and production those services will need. You can compare options with our [digital marketing agency in Varanasi](/digital-marketing-agency-varanasi) team; for businesses elsewhere in India, our [digital marketing service for Hyderabad](/digital-marketing-agency-hyderabad) is delivered remotely from Varanasi."
+            },
+            {
+                "h2": "What should you send an agency to get an accurate proposal?"
+            },
+            {
+                "p": "Send the same brief to each agency. This makes the responses easier to compare and reduces back-and-forth."
+            },
+            {
+                "ul": [
+                    "What you sell, which products or services you want to promote, and who your customers are.",
+                    "The cities or areas you serve and the languages your customers use.",
+                    "Links to your website, social media profiles and Google Business Profile, if you have one.",
+                    "The main action you want customers to take: call, WhatsApp, book, visit or buy.",
+                    "Marketing you have already tried and anything you learned from it.",
+                    "Photos, videos or information your team can supply, and the person who will approve work.",
+                    "Important dates, such as a launch or a seasonal promotion.",
+                    "Whether you are willing to share a total budget range, and whether that range includes advertising."
+                ]
+            },
+            {
+                "p": "You do not need to share passwords to request a proposal. If an agency needs access later, give it user access through the relevant platform and keep ownership of your accounts."
+            },
+            {
+                "h2": "How to compare digital marketing proposals"
+            },
+            {
+                "figure": {
+                    "src": "/images/blog/digital-marketing-cost-varanasi-process.webp",
+                    "alt": "Checklist diagram showing five steps: write one brief, request itemised quotes, agree ownership, track real enquiries, and review and adjust, plus checks before signing",
+                    "caption": "A suggested process for briefing agencies, comparing proposals and reviewing the work. Diagram by Wizards Next LLP.",
+                    "width": 1200,
+                    "height": 964
+                }
+            },
+            {
+                "p": "Put the proposals side by side and check each of these points:"
+            },
+            {
+                "ol": [
+                    "**Deliverables:** are quantities, formats and platforms written down?",
+                    "**Exclusions:** which tasks, such as shoots, website changes or ad creative, cost extra?",
+                    "**Ownership:** will your business retain admin access to its domain, website, ad accounts and analytics? Who owns the finished content and source files?",
+                    "**Reporting:** how often will you receive a report, and will it separate activity such as posts and clicks from enquiries and sales?",
+                    "**Terms:** what are the payment dates, minimum commitment, cancellation notice and handover arrangements?",
+                    "**Evidence:** can the agency show relevant work and explain what it did itself? Treat guaranteed rankings or guaranteed sales as a warning sign."
+                ]
+            },
+            {
+                "p": "The lowest quote is not necessarily the lowest total cost if essential work has been left out. Equally, a larger package is only useful if each part supports your goal."
+            },
+            {
+                "h2": "How to measure whether the spending is worthwhile"
+            },
+            {
+                "p": "Agree on measurement before work begins. Record where each enquiry came from, whether it was relevant, and whether it became a customer. A simple shared record of calls, WhatsApp messages and form submissions is useful alongside website analytics, because not every offline sale is captured automatically."
+            },
+            {
+                "p": "For your own review, calculate the total marketing cost as **agency fees + advertising spend + content production + other campaign costs**. You can then divide that total by the number of qualified enquiries or new customers from the same period. Use consistent definitions each month, and remember that some customers take longer to decide than others."
+            },
+            {
+                "p": "For organic search, [Google Search Console](https://search.google.com/search-console/about) shows the searches that bring people to your site, with clicks and impressions. Paid campaigns also need conversion tracking. Our [analytics and reporting service](/services/analytics-reporting) covers measurement, and our guide to [Google Ads conversion tracking checks](/blog/google-ads-ask-advisor-fix-conversion-tracking) explains why accurate tracking matters."
+            },
+            {
+                "h2": "How Wizards Next scopes a digital marketing plan"
+            },
+            {
+                "p": "As described on our Varanasi page, we begin with a free exploration call, or a visit to our Varanasi office, to understand your business, customers and goals. We then prepare a scoped proposal, usually starting with one or two services such as social media and a website. Engagements are monthly with no lock-in. Hyderabad clients work with us remotely through video calls, WhatsApp and shared reporting; we do not have an office in Hyderabad."
+            },
+            {
+                "p": "You can review our [previous work](/our-works) and [all services](/services), or [book a call](/book) to discuss a plan for your business."
+            }
+        ],
+        "faq": [
+            {
+                "q": "What does digital marketing cost in Varanasi?",
+                "a": "It depends on the services, content, website work and advertising involved. At Wizards Next LLP, social media management starts from ₹15,000 a month and advertising budgets are separate. Other work is scoped to the business’s goals."
+            },
+            {
+                "q": "Is the advertising budget included in the agency fee?",
+                "a": "Not necessarily. Ask the agency to list its management fee and your advertising spend separately, and to confirm who pays Google, Meta or other ad platforms. Wizards Next keeps advertising budgets separate from its social media management fee."
+            },
+            {
+                "q": "Which digital marketing service should a small business start with?",
+                "a": "Choose the service closest to your main goal. SEO can help customers find your website through organic search, paid ads can reach selected searches or audiences, and social media can show your products and build familiarity. Starting with a focused scope makes results easier to review."
+            },
+            {
+                "q": "Can Wizards Next work with businesses in Hyderabad?",
+                "a": "Yes. Wizards Next is based in Varanasi and works with Hyderabad businesses remotely through video calls, WhatsApp and shared reporting. It does not have a Hyderabad office."
+            },
+            {
+                "q": "Does Wizards Next require a long-term contract?",
+                "a": "No. Wizards Next works on rolling monthly engagements with no lock-in."
+            }
+        ],
+        "sources": [
+            {
+                "label": "Google Ads Help — How the Google Ads auction works",
+                "url": "https://support.google.com/google-ads/answer/6366577?hl=en"
+            },
+            {
+                "label": "Google Search Central — Do you need an SEO?",
+                "url": "https://developers.google.com/search/docs/fundamentals/do-i-need-seo"
+            },
+            {
+                "label": "Google Search Console",
+                "url": "https://search.google.com/search-console/about"
+            }
+        ]
+    },
+    {
         slug: 'google-ads-exact-phrase-match-ai-overviews-ai-mode',
         title: 'Exact and Phrase Match Ads Can Now Show in AI Overviews and AI Mode: What Indian Advertisers Should Know',
         metaTitle: 'Exact & Phrase Match Ads in AI Overviews',
